@@ -177,10 +177,13 @@ h1, h2, h3 {
     height: clamp(44px, 10vw, 72px);
     width: auto;
     object-fit: contain;
-    filter: invert(1) contrast(200%) brightness(120%);
-    mix-blend-mode: screen;
     transition: var(--transition);
     flex-shrink: 0;
+}
+
+.nav-header .nav-logo {
+    /* Pure white (#FFFFFF), preserving the original image's transparency. */
+    filter: brightness(0) invert(1);
 }
 
 .nav-logo:hover { transform: rotate(-6deg) scale(1.06); }
